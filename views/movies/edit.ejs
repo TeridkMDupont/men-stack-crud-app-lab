@@ -1,0 +1,23 @@
+<body>
+  <!-- update the header -->
+  <h1>Edit <%= movie.title %></h1>
+    <form action="/movies/<%= movie._id %>?_method=PUT" method="POST">
+      <label for="title">Name:</label>
+      <input type="text" name="title" id="title" value="<%= movie.title %>"/>
+
+      <label for="duration">Duration (min.):</label>
+      <input type="number" name="duration" id="duration" value="<%= movie.duration %>"/>
+
+      <label for="hatedIt">Hated It?</label>
+      <input type="checkbox" name="hatedIt" id="hatedIt"  <% if (movie.hatedIt) { %>checked<% } %>/>
+
+      <label for="likedIt">Liked It?</label>
+      <input type="checkbox" name="likedIt" id="likedIt"   <% if (movie.likedIt) { %>checked<% } %>/>
+
+      <label for="lovedIt">Loved It??</label>
+      <input type="checkbox" name="lovedIt" id="lovedIt"  <% if (movie.lovedIt) { %>checked<% } %>/>
+
+      <button type="submit">Update Movie</button>
+    </form>
+  <h3><a href="/movies">Back to the Collection</a></h3>
+</body>

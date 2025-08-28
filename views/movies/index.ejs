@@ -1,0 +1,21 @@
+<!-- views/fruits/index.ejs -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Index Page</title>
+  </head>
+  <body>
+    <h1>Movie Collection</h1>
+      <ul>
+    <% movies.forEach(movie => { %>
+      <li> 
+        <a href="/movies/<%=movie._id%>">I have watched <%= movie.title %>, it was <%= movie.duration%> minutes long!</a>
+      </li>
+    <% }); %>
+  </ul>
+   <a href="/movies/new">Add a New Movie</a>
+  </body>
+</html>

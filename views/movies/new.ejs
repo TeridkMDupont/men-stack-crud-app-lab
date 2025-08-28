@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log a Movie</title>
+</head>
+<body>
+    <h1>Add a Movie to your Collection!</h1>
+      <form action="/movies" method="POST">
+    <label for="title">Name:</label>
+    <input type="text" name="title" id="title" />
+
+    <label for="duration">Duration (min.):</label>
+    <input type="number" name="duration" id="duration"/>
+
+    <label for="hatedIt">Hated It?</label>
+    <input type="checkbox" name="hatedIt" id="hatedIt" />
+
+    <label for="likedIt">Liked It?</label>
+    <input type="checkbox" name="likedIt" id="likedIt" />
+
+    <label for="lovedIt">Loved It??</label>
+    <input type="checkbox" name="lovedIt" id="lovedIt" />
+
+    <button type="submit">Add Movie</button>
+  </form>
+
+
+  <h3><a href="/movies/">Back to the Collection</a></h3>
+  </body>
+</html>
